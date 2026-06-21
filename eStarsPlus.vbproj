@@ -1,0 +1,556 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{20C2BBE7-6D2C-420C-8929-DF979C6F7226}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>eStarsPlus.My.MyApplication</StartupObject>
+    <RootNamespace>eStarsPlus</RootNamespace>
+    <AssemblyName>eStarsPlus</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <OptionExplicit>Off</OptionExplicit>
+    <OptionCompare>Binary</OptionCompare>
+    <OptionStrict>Off</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <TargetZone>Custom</TargetZone>
+    <GenerateManifests>true</GenerateManifests>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>2.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>eStarsPlus.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022,42353,42354,42355</NoWarn>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>e:\</OutputPath>
+    <DocumentationFile>eStarsPlus.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022,42353,42354,42355</NoWarn>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ActiveReports.Viewer3, Version=5.2.3.685, Culture=neutral, PublicKeyToken=cc4967777c49a3ff" />
+    <Reference Include="ActiveReports3, Version=5.2.3.685, Culture=neutral, PublicKeyToken=cc4967777c49a3ff" />
+    <Reference Include="ADODB, Version=7.0.3300.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="Microsoft.StdFormat, Version=7.0.3300.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="Microsoft.VisualBasic.Compatibility" />
+    <Reference Include="Microsoft.VisualBasic.Compatibility.Data" />
+    <Reference Include="System">
+      <HintPath>..\..\..\..\Windows\Microsoft.NET\Framework64\v2.0.50727\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Modules\eStarsPlusApp.vb" />
+    <Compile Include="AROList.Designer.vb">
+      <DependentUpon>AROList.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AROList.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AROsetup.Designer.vb">
+      <DependentUpon>AROsetup.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AROsetup.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BusinessNatureList.Designer.vb">
+      <DependentUpon>BusinessNatureList.vb</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessNatureList.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BusinessNatureSetup.Designer.vb">
+      <DependentUpon>BusinessNatureSetup.vb</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessNatureSetup.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CollectionAgentsList.Designer.vb">
+      <DependentUpon>CollectionAgentsList.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CollectionAgentsList.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CollectionAgentsSetup.Designer.vb">
+      <DependentUpon>CollectionAgentsSetup.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CollectionAgentsSetup.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CollectionAgentsStaffList.Designer.vb">
+      <DependentUpon>CollectionAgentsStaffList.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CollectionAgentsStaffList.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CollectionAgentsStaffSetup.Designer.vb">
+      <DependentUpon>CollectionAgentsStaffSetup.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CollectionAgentsStaffSetup.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modules\eStarsPlusCnn.vb" />
+    <Compile Include="Modules\eStarsPlus.vb" />
+    <Compile Include="Form1.Designer.vb">
+      <DependentUpon>Form1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AuditDataAdd.Designer.vb">
+      <DependentUpon>AuditDataAdd.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AuditDataAdd.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AuditReCompute.Designer.vb">
+      <DependentUpon>AuditReCompute.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AuditReCompute.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Bank.Designer.vb">
+      <DependentUpon>Bank.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Bank.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BankNewEdit.Designer.vb">
+      <DependentUpon>BankNewEdit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="BankNewEdit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Budget.Designer.vb">
+      <DependentUpon>Budget.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Budget.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BudgetNewEdit.Designer.vb">
+      <DependentUpon>BudgetNewEdit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="BudgetNewEdit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DeductionNewEdit.Designer.vb">
+      <DependentUpon>DeductionNewEdit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="DeductionNewEdit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Deductions.Designer.vb">
+      <DependentUpon>Deductions.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Deductions.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LogOn.Designer.vb">
+      <DependentUpon>LogOn.vb</DependentUpon>
+    </Compile>
+    <Compile Include="LogOn.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReliefNewEdit.Designer.vb">
+      <DependentUpon>ReliefNewEdit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ReliefNewEdit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reliefs.Designer.vb">
+      <DependentUpon>Reliefs.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Reliefs.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RevenueItemNewEdit.Designer.vb">
+      <DependentUpon>RevenueItemNewEdit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RevenueItemNewEdit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RevenueType.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RevenueType.Designer.vb">
+      <DependentUpon>RevenueType.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Main.Designer.vb">
+      <DependentUpon>Main.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Main.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Splash.Designer.vb">
+      <DependentUpon>Splash.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Splash.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TaxAudit.Designer.vb">
+      <DependentUpon>TaxAudit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TaxAudit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TaxAuditCoySelect.Designer.vb">
+      <DependentUpon>TaxAuditCoySelect.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TaxAuditCoySelect.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TaxAuditDataImport.Designer.vb">
+      <DependentUpon>TaxAuditDataImport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TaxAuditDataImport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TaxAuditOptions.Designer.vb">
+      <DependentUpon>TaxAuditOptions.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TaxAuditOptions.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TaxTable.Designer.vb">
+      <DependentUpon>TaxTable.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TaxTable.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WHTable.Designer.vb">
+      <DependentUpon>WHTable.vb</DependentUpon>
+    </Compile>
+    <Compile Include="WHTable.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InitialSettings.Designer.vb">
+      <DependentUpon>InitialSettings.vb</DependentUpon>
+    </Compile>
+    <Compile Include="InitialSettings.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Reports\rptAgentList.Designer.vb">
+      <DependentUpon>rptAgentList.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\rptAgentList.vb">
+    </Compile>
+    <Compile Include="OfficeDataSet.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>OfficeDataSet.xsd</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="AROList.resx">
+      <DependentUpon>AROList.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AROsetup.resx">
+      <DependentUpon>AROsetup.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BusinessNatureList.resx">
+      <DependentUpon>BusinessNatureList.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BusinessNatureSetup.resx">
+      <DependentUpon>BusinessNatureSetup.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CollectionAgentsList.resx">
+      <DependentUpon>CollectionAgentsList.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CollectionAgentsSetup.resx">
+      <DependentUpon>CollectionAgentsSetup.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CollectionAgentsStaffList.resx">
+      <DependentUpon>CollectionAgentsStaffList.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CollectionAgentsStaffSetup.resx">
+      <DependentUpon>CollectionAgentsStaffSetup.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AuditDataAdd.resx">
+      <DependentUpon>AuditDataAdd.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AuditReCompute.resx">
+      <DependentUpon>AuditReCompute.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Bank.resx">
+      <DependentUpon>Bank.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BankNewEdit.resx">
+      <DependentUpon>BankNewEdit.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Budget.resx">
+      <DependentUpon>Budget.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BudgetNewEdit.resx">
+      <DependentUpon>BudgetNewEdit.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DeductionNewEdit.resx">
+      <DependentUpon>DeductionNewEdit.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deductions.resx">
+      <DependentUpon>Deductions.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LogOn.resx">
+      <DependentUpon>LogOn.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReliefNewEdit.resx">
+      <DependentUpon>ReliefNewEdit.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reliefs.resx">
+      <DependentUpon>Reliefs.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RevenueItemNewEdit.resx">
+      <DependentUpon>RevenueItemNewEdit.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RevenueType.resx">
+      <DependentUpon>RevenueType.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Main.resx">
+      <DependentUpon>Main.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Splash.resx">
+      <DependentUpon>Splash.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TaxAudit.resx">
+      <DependentUpon>TaxAudit.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TaxAuditCoySelect.resx">
+      <DependentUpon>TaxAuditCoySelect.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TaxAuditDataImport.resx">
+      <DependentUpon>TaxAuditDataImport.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TaxAuditOptions.resx">
+      <DependentUpon>TaxAuditOptions.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TaxTable.resx">
+      <DependentUpon>TaxTable.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WHTable.resx">
+      <DependentUpon>WHTable.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InitialSettings.resx">
+      <DependentUpon>InitialSettings.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\licenses.licx" />
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptAgentList.resx">
+      <DependentUpon>rptAgentList.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="My Project\app.manifest" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="OfficeDataSet.xsc">
+      <DependentUpon>OfficeDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="OfficeDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>OfficeDataSet.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="OfficeDataSet.xss">
+      <DependentUpon>OfficeDataSet.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.2.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 2.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="AxDDActiveReportsViewer2">
+      <Guid>{A45D986F-3AAF-4A3B-A003-A6C53E8715A2}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>aximp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="AxMSDataListLib">
+      <Guid>{F0D2F211-CCB0-11D0-A316-00AA00688B10}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>aximp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="DDActiveReportsViewer2">
+      <Guid>{A45D986F-3AAF-4A3B-A003-A6C53E8715A2}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="MSDataListLib">
+      <Guid>{F0D2F211-CCB0-11D0-A316-00AA00688B10}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="stdole">
+      <Guid>{00020430-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lace13.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
